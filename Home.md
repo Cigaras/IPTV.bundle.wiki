@@ -31,5 +31,6 @@ PREFIX = '/video/IPTV'
 to
 ```
 PREFIX = '/video/IPTV2'
-``
+```
+
 and done :)
