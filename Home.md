@@ -6,3 +6,4 @@ Welcome to the IPTV.bundle wiki!
 4. [Compatibility and limitations](../Compatibility-and-limitations)
 5. [Supported protocols](../Supported-protocols)
 6. [Troubleshooting](../Troubleshooting)
+7. [How to install IPTV.bundle multiple times](../How-to-install-IPTV.bundle-multiple-times)
