@@ -2,7 +2,7 @@
 
 If You encounter errors or some streams do not work please do the following:
 
-1. Make sure the playlist file is [encoded in UTF-8 without BOM][6].
+1. Make sure the playlist file is [encoded in UTF-8 without BOM](Supported-protocols).
 
 2. If urls in Your playlist end with `.ts` change it to `.m3u8` as suggested in issue [#40](https://github.com/Cigaras/IPTV.bundle/issues/40#issuecomment-243913047).
 
