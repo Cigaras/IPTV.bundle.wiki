@@ -2,11 +2,11 @@
 
 If You encounter errors or some streams do not work please do the following:
 
-1. Make sure the playlist file is [encoded in UTF-8 without BOM](Supported-protocols).
+1. Try to play the stream in [VLC] player, if it fails Your stream is invalid and will not play on any device.
 
-2. If urls in Your playlist end with `.ts` change it to `.m3u8` as suggested in issue [#40](https://github.com/Cigaras/IPTV.bundle/issues/40#issuecomment-243913047).
+2. Make sure the playlist file is encoded in UTF-8 without BOM using [Notepad++](https://notepad-plus-plus.org/) or similar editor.
 
-3. Try to play the stream in [VLC] player, if it fails Your stream is invalid and will not play on any device.
+3. If urls in Your playlist end with `.ts` changing it to `.m3u8` might help as suggested in issue [#40](https://github.com/Cigaras/IPTV.bundle/issues/40#issuecomment-243913047).
 
 4. Try disabling [Direct Play and Direct Stream](https://support.plex.tv/hc/en-us/articles/200250387-Streaming-Media-Direct-Play-and-Direct-Stream) in Your player settings, this helps 9 of 10 times.
 
