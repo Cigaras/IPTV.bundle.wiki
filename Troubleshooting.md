@@ -2,7 +2,7 @@
 
 If You encounter errors or some streams do not work please do the following:
 
-1. Try to play the stream in [VLC] player, if it fails Your stream is invalid and will not play on any device.
+1. Try to play the stream in [VLC](http://www.videolan.org/) player, if it fails Your stream is invalid and will not play on any device.
 
 2. Make sure the playlist file is encoded in UTF-8 without BOM using [Notepad++](https://notepad-plus-plus.org/) or similar editor.
 
