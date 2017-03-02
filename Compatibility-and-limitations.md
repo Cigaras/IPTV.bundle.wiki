@@ -6,6 +6,6 @@ If You are the unlucky user without mentioned options then in plug-ins preferenc
 
 You can also try running a dedicated transcoding service and get Your streams in [preferable format](https://forums.plex.tv/discussion/comment/539331#Comment_539331), [VODServer](http://vodserver.sourceforge.net/) might be a good and free example for Windows.
 
-One more flaw of this plug-in is that it has no control over audio tracks if stream has multiple. Some players can change the track, some can not, but plug-in can not predefine one and I have [no solution](https://forums.plex.tv/discussion/85178) at the moment.
+One more flaw of this plug-in is that it has no control over audio tracks if stream has multiple. Some players can change the track, some can not, but plug-in can not pre-define one and I have [no solution](https://forums.plex.tv/discussion/85178) at the moment.
 
-Read [further][6] for specific configurations required for some streaming protocols.
+Read [further](Supported-protocols) for specific configurations required for some streaming protocols.
