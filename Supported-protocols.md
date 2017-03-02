@@ -1,27 +1,13 @@
 ### Supported protocols ###
 
-* **[HTTP]** should work on most devices natively, no specific configuration required.
+* **[HTTP](http://en.wikipedia.org/wiki/HTTP_Live_Streaming)** should work on most devices natively, no specific configuration required.
 
-* **[RTSP]** should work on most devices natively, no specific configuration required.
+* **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required.
 
-* **[RTMP]** requires special Framework Flag that makes plug-in incompatible with some older devices/players (like my TV) and is disabled by default. You can enable it in Preferences, but You need to manually uncomment 14th line in *Info.plist* file for RTMP streams to work: find ```<!--<string>UseRealRTMP</string>-->``` and change it to ```<string>UseRealRTMP</string>```.
+* **[RTMP](http://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol)** rarely works, adding attribute [`protocol="rtmp"`](Playlist-structure-and-examples) in M3U file in #EXTINF line might help but not necessary.
 
-    As Plex no longer supports webkit players, You can no longer use full RTMP urls like this:
+* **[MMS](http://en.wikipedia.org/wiki/Microsoft_Media_Server)** did not work for me on any tested devises, but plug-in will try to play MMS videos over HTTP protocol.
 
-    ```
-    rtmp://shopnbc.fmsls.entriq.net:443/live/ playpath=live_01@13361 swfurl=http://shopnbc.img.entriq.net/img/ShopNBCLivePlayer/main.swf pageurl=http://www.shopnbc.com/
-    ```
+* **[UDP](https://en.wikipedia.org/wiki/Multicast)** and **[RTP](https://en.wikipedia.org/wiki/Real-time_Transport_Protocol)** do not work, [udpxy](http://www.udpxy.com/index-en.html) or similar service is required to convert it to HTTP as suggested in issue [#32](https://github.com/Cigaras/IPTV.bundle/issues/32).
 
-    You can only use single URL address without attributes, for example:
-
-    ```
-    rtmp://shopnbc.fmsls.entriq.net:443/live/live_01@13361
-    ```
-
-    If Real RTMP option in preferences is disabled, plug-in will try to play stream over HTTP protocol, some streams work that way. If Real RTMP option is enabled, but ```UseRealRTMP``` flag in *Info.plist* file is disabled, then Plex will try to use [its own hosted SWF player](http://www.plexapp.com/player/player.php) and will fail because as mentioned above Plex no longer supports webkit players.
-
-* **[MMS]** did not work for me on any tested devises, but plug-in will try to play MMS videos over HTTP protocol.
-
-* **[UDP]** and **[RTP]** do not work, [udpxy](http://www.udpxy.com/index-en.html) or similar service is required to convert it to HTTP as suggested in issue [#32](https://github.com/Cigaras/IPTV.bundle/issues/32).
-
-Keep in mind that all streams are unique and Plex will not be able to play all of them, not because of plug-ins fault but because of Plex players limitations (read [Compatibility and limitations][5]).
+Keep in mind that all streams are unique and Plex will not be able to play all of them, not because of plug-ins fault but because of Plex players limitations (read [Compatibility and limitations](Compatibility-and-limitations)).
