@@ -19,5 +19,3 @@
   NAME = 'IPTV2'
   PREFIX = '/video/iptv2'
   ```
-
-You have done it :)
