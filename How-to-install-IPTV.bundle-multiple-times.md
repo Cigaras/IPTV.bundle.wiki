@@ -1,31 +1,23 @@
-Change directory name to something like IPTV2.bundle
-alter info.plist
+1. Change directory name, lets say to `IPTV2.bundle`
 
-change
-```
-<string>com.plexapp.plugins.IPTV</string>
-```
-to
-```
-<string>com.plexapp.plugins.IPTV2</string>
-```
-edit init.py
+2. Edit file [Info.plist](https://github.com/Cigaras/IPTV.bundle/blob/master/Contents/Info.plist#L6), find:
+   ```
+   <string>com.plexapp.plugins.iptv</string>
+   ```
+   change to:
+   ```
+   <string>com.plexapp.plugins.iptv2</string>
+   ```
 
-Change
-```
-TITLE = 'IPTV'
-```
-to
-```
-TITLE = 'IPTV2'
-```
-change
-```
-PREFIX = '/video/IPTV'
-```
-to
-```
-PREFIX = '/video/IPTV2'
-```
+3. Edit file [\_\_init\_\_.py](https://github.com/Cigaras/IPTV.bundle/blob/master/Contents/Code/__init__.py#L21-L22), find:
+  ```
+  NAME = 'IPTV'
+  PREFIX = '/video/iptv'
+  ```
+  change to:
+  ```
+  NAME = 'IPTV2'
+  PREFIX = '/video/iptv2'
+  ```
 
-and done :)
+You have done it :)
