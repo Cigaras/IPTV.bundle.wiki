@@ -7,7 +7,7 @@ Included sample playlist is for testing purposes only, some streams might be dea
   * [Google.com](http://lmgtfy.com/?q=iptv+m3u)
 
 Playlist supports additional attributes that can be optionally defined in line after #EXTINF:0 and before the name of the media:
-  * **tvg-id**, **tvg-name** - used to identify channel in [XMLTV][4];
+  * **tvg-id**, **tvg-name** - used to identify channel in [XMLTV](Program-guide);
   * **tvg-logo**, **logo** - stream logo or icon, can use remote media (url must include http part) or stored images from *\IPTV.bundle\Content\Resources* folder (file name must include extension);
   * **art** - stream background art, works same as logo;
   * **group-title** - category name (for a channel to be visible in multiple categories [just make a copy of an entry in the playlist with different category name](https://github.com/Cigaras/IPTV.bundle/issues/60));
@@ -23,6 +23,4 @@ http://192.168.1.1:1111/udp/224.3.3.112:1234
 http://192.168.1.1:1111/udp/224.3.3.113:1234
 ```
 
-At the moment this plug-in is [unable to handle multiple playlists][8], but it is possible to have [multiple instances of this plug-in](https://github.com/Cigaras/IPTV.bundle/issues/21#issuecomment-159568329) and use different playlist for each, not the prettiest way but it is a solution.
-
-Read further for more information about [supported protocols and required configurations][6].
+Read further for more information about [supported protocols and required configurations](Supported-protocols).
