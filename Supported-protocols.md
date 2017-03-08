@@ -2,7 +2,7 @@
 
 * **[HTTP](http://en.wikipedia.org/wiki/HTTP_Live_Streaming)** should work on most devices natively, no specific configuration required.
 
-* **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required, but usualy it does not ([#31](https://github.com/Cigaras/IPTV.bundle/issues/31), [#62](https://github.com/Cigaras/IPTV.bundle/issues/62))
+* **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required, but usualy it does not ([#31](https://github.com/Cigaras/IPTV.bundle/issues/31), [#62](https://github.com/Cigaras/IPTV.bundle/issues/62)).
 
 * **[RTMP](http://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol)** rarely works, adding attribute [`protocol="rtmp"`](Playlist-structure-and-examples) in M3U file in #EXTINF line might help but not necessary.
 
