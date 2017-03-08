@@ -1,5 +1,6 @@
 Welcome to the IPTV.bundle wiki!
 
+0. [Home]()
 1. [Installation](Installation)
 2. [Playlist structure and examples](Playlist-structure-and-examples)
 3. [Program guide](Program-guide)
