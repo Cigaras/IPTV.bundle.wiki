@@ -6,6 +6,8 @@ Included sample playlist is for testing purposes only, some streams might be dea
   * [FreeTuxTv.net](http://database.freetuxtv.net)
   * [Google.com](http://lmgtfy.com/?q=iptv+m3u)
 
+To force playlist reload You need to set automatic M3U reload time to "never" in plug-ins preferences and restart the server or wait for playlist to reload automatically on set time.
+
 ### Attributes ###
 
 Playlist supports additional attributes that can be optionally defined in line after #EXTINF:0 and before the name of the media:
