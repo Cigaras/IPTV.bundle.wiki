@@ -33,11 +33,12 @@ See included [sample playlist](https://github.com/Cigaras/IPTV.bundle/blob/maste
 
 It is possible to define specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values can be found in file  [_Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420).
 
-### Supported M3U [directives](https://en.wikipedia.org/wiki/M3U#Extended_M3U) ###
+### [Directives](https://en.wikipedia.org/wiki/M3U#Extended_M3U) ###
+
   * `#EXTM3U` - File header. Must be the first line of the file.
-  * `#EXTINF` - Stream information, including runtime that has no effect but is required, any of the attributes listed above and a title (example is provided [above](Playlist-structure-and-examples#attributes)).
+  * `#EXTINF` - Stream information, including runtime that has no effect but is required, any of the attributes listed [above](Playlist-structure-and-examples#attributes) and a title (example is provided [above](Playlist-structure-and-examples#attributes)).
   * [`#EXTIMPORT`](https://github.com/Cigaras/IPTV.bundle/pull/85) - Used to import entries from other playlist ([sample](https://gist.github.com/myso-kr/360aee90e5f904b8d54b1eca06445bed)).
   * [`#EXTGRP`](https://github.com/Cigaras/IPTV.bundle/issues/91) - Might be used instead of [`group-title`](Playlist-structure-and-examples#attributes) attribute.
-  * Any other comments starting with # (like [`#EXTVLCOPT`](https://github.com/Cigaras/IPTV.bundle/issues/74)) can be present in playlist, but will have no effect on playlist or playback.
+  * Any other comments starting with `#` (like [`#EXTVLCOPT`](https://github.com/Cigaras/IPTV.bundle/issues/74)) can be present in playlist, but will have no effect on playlist or playback.
 
 Read further for more information about [supported protocols and required configurations](Supported-protocols).
