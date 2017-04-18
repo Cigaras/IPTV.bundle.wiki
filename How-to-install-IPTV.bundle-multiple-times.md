@@ -10,12 +10,10 @@
    ```
 
 3. Edit file [\_\_init\_\_.py](https://github.com/Cigaras/IPTV.bundle/blob/master/Contents/Code/__init__.py#L21-L22), find:
-  ```
-  NAME = 'IPTV'
-  PREFIX = '/video/iptv'
-  ```
-  change to:
-  ```
-  NAME = 'IPTV2'
-  PREFIX = '/video/iptv2'
-  ```
+   ```
+   NAME = 'IPTV'
+   ```
+   change to:
+   ```
+   NAME = 'IPTV2'
+   ```
