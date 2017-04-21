@@ -1,4 +1,4 @@
-1. [Home]()
+1. [Home](https://github.com/Cigaras/IPTV.bundle/wiki)
 2. [Installation](Installation)
 3. [Playlist structure and examples](Playlist-structure-and-examples)
 4. [Program guide](Program-guide)
