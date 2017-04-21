@@ -14,7 +14,7 @@ One more flaw of this plug-in is that it has no control over audio tracks if str
 
 * **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required, but usualy it does not ([#31](https://github.com/Cigaras/IPTV.bundle/issues/31), [#62](https://github.com/Cigaras/IPTV.bundle/issues/62)).
 
-* **[RTMP](http://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol)** rarely works, adding attribute [`protocol="rtmp"`](Playlist-structure-and-examples) in M3U file in #EXTINF line might help but not necessary.
+* **[RTMP](http://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol)** rarely works, adding attribute [`protocol="rtmp"`](Playlist#attributes) in M3U file in #EXTINF line might help but not necessary.
 
 * **[MMS](http://en.wikipedia.org/wiki/Microsoft_Media_Server)** did not work for me on any tested devises, but plug-in will try to play MMS videos over HTTP protocol.
 
