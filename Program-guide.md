@@ -15,7 +15,7 @@ Plug-in will try to match the program guide with playlist streams by the stream 
   ...
 </tv>
 ```
-then previously [mentioned](Playlist-structure-and-examples) playlist might look like this:
+then previously [mentioned](Playlist) playlist might look like this:
 ```
 #EXTM3U
 #EXTINF:0 tvg-id="id1" tvg-logo="icon-default.png" group-title="Cartoons" group-logo="icon-folder.png",Cartoon Network
