@@ -12,14 +12,14 @@ To force playlist reload You need to set automatic M3U reload time to "never" in
 
 Playlist supports additional attributes that can be optionally defined in line after #EXTINF:0 and before the name of the media:
   * `tvg-id` - used to identify channel in [XMLTV](Program-guide);
-  * `tvg-name=` - alternative way to identify channel by name in [XMLTV](Program-guide);
+  * `tvg-name` - alternative way to identify channel by name in [XMLTV](Program-guide);
   * `tvg-logo` or `logo` - stream logo or icon, can use remote media (url must include http part) or stored images from _\IPTV.bundle\Content\Resources_ folder (file name must include extension);
   * `art` - stream background art, works same as logo;
   * `group-title` - category name (for a channel to be visible in multiple categories [just make a copy of an entry in the playlist with different category name](https://github.com/Cigaras/IPTV.bundle/issues/60));
   * `group-logo` - category logo, only counts what is defined in first line where specific category is first time spotted, that means if You have two channels with same category name, logo and art supplied in first line of those two will be used;
   * `group-art` - category background art, works same as group-logo.
 
-Attribute value must surrounded by quotation marks like this:
+Attribute value must be surrounded by quotation marks like this:
 ```
 #EXTM3U
 #EXTINF:0 tvg-id="Cartoon Network" tvg-logo="icon-default.png" group-title="Cartoons" group-logo="icon-folder.png",Cartoon Network
