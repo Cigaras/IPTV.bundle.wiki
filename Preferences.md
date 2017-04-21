@@ -1,0 +1,33 @@
+1. **[Playlist](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples) filename or URL** - Multiple entries can be entered separated with semicolon. Please keep in mind that default file playlist.m3u will be overwritten on update.
+
+2. **[XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) filename or URL** - Multiple entries can be entered separated with semicolon.
+
+3. **Local path or URL where images are stored** - If left empty images will be loaded from Resources folder ([#96](https://github.com/Cigaras/IPTV.bundle/issues/96)).
+
+4. **Use filename as a group name if [group-title attribute](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples#attributes) is not available**
+
+5. **Try to use group or stream title as a .png file filename if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples#attributes) are not available** ([#108](https://github.com/Cigaras/IPTV.bundle/issues/108))
+
+6. **Sort [groups](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples#attributes) by name**
+
+7. **Sort streams by name**
+
+8. **Number of items to show per page** - High number might break the plug-in.
+
+9. **Number of hours to look forward when displaying program guide** - High number might break the plug-in.
+
+10. **Enable search** - Will add a new button to main menu to search for playlists items by title, will not work on some devices ([#106](https://github.com/Cigaras/IPTV.bundle/issues/106)).
+
+11. **Enable manual playlist reload** - Will add a new button to main menu.
+
+12. **Enable manual program guide reload** - Will add a new button to main menu.
+
+13. **Enable preferences on other devices than Plex Web** - Will add a new button to main menu, will not work on most devices.
+
+14. **At what hour should plug-in automatically reload the [M3U](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples) files?** - Automatically reloads playlist once a day, either way playlist will be loaded first time starting the plug-in if it was not loaded before or filename has changed.
+
+15. **At what hour should plug-in automatically reload the [XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) files?** - Automatically reloads program guide once a day, best use would be to set one hour after [WebGrab+Plus](http://webgrabplus.com/) grabs program guide for a new day.
+
+16. **Custom [User-Agent](https://en.wikipedia.org/wiki/User_agent) string** ([#79](https://github.com/Cigaras/IPTV.bundle/issues/79))
+
+17. **Optimized for streaming** - Switching this off might force PMS to transcode everything even when [Direct Play and Direct Stream](https://github.com/Cigaras/IPTV.bundle/wiki/Compatibility-and-limitations) options are unavailable.
