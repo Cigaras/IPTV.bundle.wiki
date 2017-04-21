@@ -3,7 +3,7 @@ Welcome to the IPTV.bundle wiki!
 1. [Home](https://github.com/Cigaras/IPTV.bundle/wiki)
 2. [Installation](Installation)
 3. [Preferences](Preferences)
-4. [Playlist structure and examples](Playlist-structure-and-examples)
+4. [Playlist](Playlist)
 5. [Program guide](Program-guide)
 6. [Compatibility and limitations](Compatibility-and-limitations)
 7. [Troubleshooting](Troubleshooting)
