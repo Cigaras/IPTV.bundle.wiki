@@ -1,6 +1,6 @@
-1. **[Playlist](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist) filename or URL** - Multiple entries can be entered separated with semicolon. Please keep in mind that default file playlist.m3u will be overwritten on update.
+1. **[Playlist](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist) filename or URL** - Multiple entries can be entered separated with semicolon. Please keep in mind that default file playlist.m3u will be overwritten on update. More info can be found at [Playlist wiki page](Playlist).
 
-2. **[XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) filename or URL** - Multiple entries can be entered separated with semicolon.
+2. **[XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) filename or URL** - Multiple entries can be entered separated with semicolon. More info can be found at [Program guide wiki page](Program-guide).
 
 3. **Local path or URL where images are stored** - If left empty images will be loaded from Resources folder ([#96](https://github.com/Cigaras/IPTV.bundle/issues/96)).
 
