@@ -24,9 +24,9 @@
 
 13. **Enable preferences on other devices than Plex Web** - Will add a new button to main menu, will not work on most devices.
 
-14. **At what hour should plug-in automatically reload the [M3U](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist) files?** - Automatically reloads playlist once a day, either way playlist will be loaded first time starting the plug-in if it was not loaded before or filename has changed.
+14. **At what hour should plug-in automatically reload the [M3U](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist) files?** - Automatically reloads playlist once a day. Playlist will be reloaded starting the plug-in or after changing the filename independently of this setting, however please keep in mind that Plex likes to keep plug-ins in the background so it might require to restart the Plex Media Server for playlist to reload. You can always force playlist reload manually by enabling manual reload above and clicking new button in the main menu.
 
-15. **At what hour should plug-in automatically reload the [XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) files?** - Automatically reloads program guide once a day, best use would be to set one hour after [WebGrab+Plus](http://webgrabplus.com/) grabs program guide for a new day.
+15. **At what hour should plug-in automatically reload the [XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) files?** - Automatically reloads program guide once a day, best use would be to set one hour after [WebGrab+Plus](http://webgrabplus.com/) grabs program guide for a new day. You can force program guide reload manually by enabling manual reload above and clicking new button in the main menu.
 
 16. **Custom [User-Agent](https://en.wikipedia.org/wiki/User_agent) string** ([#79](https://github.com/Cigaras/IPTV.bundle/issues/79))
 
