@@ -1,6 +1,6 @@
 ### Program guide ###
 
-As of version 1.2 and further this plug-in supports [program guide](http://en.wikipedia.org/wiki/Electronic_program_guide) in [XMLTV](https://en.wikipedia.org/wiki/XMLTV) format, you can specify file name (but You can not specify a path outside Resources folder because Plex prohibits it) or a link to an online file in preferences. If using online guide You need to specify a direct link to it, with http part included. Remote guide might be compressed in [GZIP](https://en.wikipedia.org/wiki/Gzip) format, file name should end with `.xml.gz` then, other compression algorithms and local compressed files are not supported at the moment.
+As of version 1.2 and further this plug-in supports [program guide](http://en.wikipedia.org/wiki/Electronic_program_guide) in [XMLTV format](http://wiki.xmltv.org/index.php/XMLTVFormat), you can specify file name (but You should not specify a path outside Resources folder because Plex prohibits it) or a link to an online file in preferences. If using online guide You need to specify a direct link to it, with http part included. Remote guide might be compressed in [GZIP](https://en.wikipedia.org/wiki/Gzip) format, file name should end with `.xml.gz` then, other compression algorithms and local compressed files are not supported at the moment.
 
 Plug-in will try to match the program guide with playlist streams by the stream title, but to make things easier **tvg-id** attribute might be used to represent the exact XMLTV channel, for example if XMLTV looks something like this:
 ```
