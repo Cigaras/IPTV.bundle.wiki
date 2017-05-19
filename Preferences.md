@@ -6,7 +6,7 @@
 
 4. **Use filename as a group name if [group-title attribute](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) is not available**
 
-5. **Try to use group or stream title as a .png file filename if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) are not available** ([#108](https://github.com/Cigaras/IPTV.bundle/issues/108))
+5. **Try to use group or stream title as a .png file filename if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) are not available** - At the moment "+" symbol is replaced by space for some reason, so if You have an item named something like "TV+" then logo file should be named "TV .png" ([#108](https://github.com/Cigaras/IPTV.bundle/issues/108)).
 
 6. **Sort [groups](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) by name**
 
