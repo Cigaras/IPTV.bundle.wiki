@@ -6,7 +6,7 @@
 
 4. **Use filename as a group name if [group-title attribute](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) is not available**
 
-5. **Try to use group or stream title as a .png file filename if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) are not available** - At the moment "+" symbol is replaced by space for some reason, so if You have an item named something like "TV+" then logo file should be named "TV .png" ([#108](https://github.com/Cigaras/IPTV.bundle/issues/108)).
+5. **Try to use group or stream title with a .png extension for a filename if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) are not provided** - At the moment "+" symbol is replaced by space for some reason, so if You have an item named something like "TV+" then logo file should be named "TV .png" ([#108](https://github.com/Cigaras/IPTV.bundle/issues/108)). **If this option is disabled, plug-in will try to use program guide icons** ([/tv/channel/icon](http://wiki.xmltv.org/index.php/XMLTVFormat)) if [logo attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) are not provided ([#130](https://github.com/Cigaras/IPTV.bundle/issues/130)).
 
 6. **Sort [groups](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#attributes) by name**
 
