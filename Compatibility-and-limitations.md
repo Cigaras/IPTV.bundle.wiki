@@ -12,7 +12,7 @@ One more flaw of this plug-in is that it has no control over audio tracks if str
 
 * **[HTTP](http://en.wikipedia.org/wiki/HTTP_Live_Streaming)** should work on most devices natively, no specific configuration required.
 
-* **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required, but usualy it does not ([#31](https://github.com/Cigaras/IPTV.bundle/issues/31), [#62](https://github.com/Cigaras/IPTV.bundle/issues/62)).
+* **[RTSP](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)** should work on most devices natively, no specific configuration required, but usually it does not ([#31](https://github.com/Cigaras/IPTV.bundle/issues/31), [#62](https://github.com/Cigaras/IPTV.bundle/issues/62)). As of version [2.0.x](https://github.com/Cigaras/IPTV.bundle/releases) it is possible to define specific protocol with some [advanced attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist-structure-and-examples#advance-attributes), however according to [Plex Framework](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420) [RTSP](https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol) is not a valid option, possible options are [DASH](https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP), HTTP, [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming) and [RTMP](https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol).
 
 * **[RTMP](http://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol)** rarely works, adding attribute [`protocol="rtmp"`](Playlist#attributes) in M3U file in #EXTINF line might help but not necessary.
 
