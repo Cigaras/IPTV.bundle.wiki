@@ -30,4 +30,4 @@
 
 16. **Custom [User-Agent](https://en.wikipedia.org/wiki/User_agent) string** ([#79](https://github.com/Cigaras/IPTV.bundle/issues/79))
 
-17. **Optimized for streaming** - Switching this off might force PMS to transcode everything even when [Direct Play and Direct Stream](https://github.com/Cigaras/IPTV.bundle/wiki/Compatibility-and-limitations) options are unavailable.
+17. **Optimized for streaming** - Switching this off might force PMS to transcode everything even when [Direct Play and Direct Stream](https://github.com/Cigaras/IPTV.bundle/wiki/Compatibility-and-limitations) options are unavailable. Can be overridden for individual playlist items with [advanced attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#advanced-attributes).
