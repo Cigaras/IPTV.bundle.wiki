@@ -29,7 +29,7 @@ http://192.168.1.1:1111/udp/224.3.3.113:1234
 ```
 See included [sample playlist](https://github.com/Cigaras/IPTV.bundle/blob/master/Contents/Resources/playlist.m3u) for a bigger example.
 
-### Advance attributes ###
+### Advanced attributes ###
 
 It is possible to define specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values can be found in file  [_Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420).
 
