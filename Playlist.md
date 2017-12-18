@@ -31,7 +31,9 @@ See included [sample playlist](https://github.com/Cigaras/IPTV.bundle/blob/maste
 
 ### Advanced attributes ###
 
-It is possible to define specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values can be found in file [_\Plex\Plex Media Server\Resources\Plug-ins-...\Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420).
+It is possible to define a specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values can be found in file [_\Plex\Plex Media Server\Resources\Plug-ins-...\Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420).
+
+It is also possible to define a specific [user agent](https://en.wikipedia.org/wiki/User_agent) string for a stream using attribute `user_agent` that would be used instead of the default one or the one defined in [preferences](Preferences).
 
 Another advanced attribute is [`optimized_for_streaming`](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420). It is meant to override 17th option in [preferences](https://github.com/Cigaras/IPTV.bundle/wiki/Preferences). When set to `1` it says Plex to play stream directly without transcoding and `0` should force it to transcode disregarding [Direct Play and Direct Stream settings](https://github.com/Cigaras/IPTV.bundle/wiki/Compatibility-and-limitations).
 
@@ -41,6 +43,7 @@ Another advanced attribute is [`optimized_for_streaming`](https://forums.plex.tv
   * `#EXTINF` - Stream information, including runtime that has no effect but is required, any of the attributes listed [above](Playlist-structure-and-examples#attributes) and a title (example is provided [above](Playlist-structure-and-examples#attributes)).
   * [`#EXTIMPORT`](https://github.com/Cigaras/IPTV.bundle/pull/85) - Used to import entries from other playlist ([sample](https://gist.github.com/myso-kr/360aee90e5f904b8d54b1eca06445bed)).
   * [`#EXTGRP`](https://github.com/Cigaras/IPTV.bundle/issues/91) - Might be used instead of [`group-title`](Playlist-structure-and-examples#attributes) attribute.
+  * [`#EXTVLCOPT:http-user-agent`](https://github.com/Cigaras/IPTV.bundle/issues/164) - Might be used instead of [`user_agent`](Playlist-structure-and-examples#attributes) attribute.
   * Any other comments starting with `#` (like [`#EXTVLCOPT`](https://github.com/Cigaras/IPTV.bundle/issues/74)) can be present in playlist, but will have no effect on playlist or playback.
 
 Read further for more information about [supported protocols and required configurations](Supported-protocols).
