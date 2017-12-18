@@ -28,6 +28,6 @@
 
 15. **At what hour should plug-in automatically reload the [XMLTV](https://github.com/Cigaras/IPTV.bundle/wiki/Program-guide) files?** - Automatically reloads program guide once a day, best use would be to set one hour after [WebGrab+Plus](http://webgrabplus.com/) grabs program guide for a new day. You can force program guide reload manually by enabling manual reload above and clicking new button in the main menu.
 
-16. **Custom [User-Agent](https://en.wikipedia.org/wiki/User_agent) string** ([#79](https://github.com/Cigaras/IPTV.bundle/issues/79))
+16. **Custom [User-Agent](https://en.wikipedia.org/wiki/User_agent) string** ([#79](https://github.com/Cigaras/IPTV.bundle/issues/79), [#156](https://github.com/Cigaras/IPTV.bundle/issues/156), [#164](https://github.com/Cigaras/IPTV.bundle/issues/164)).
 
 17. **Optimized for streaming** - Switching this off might force PMS to transcode everything even when [Direct Play and Direct Stream](https://github.com/Cigaras/IPTV.bundle/wiki/Compatibility-and-limitations) options are unavailable. Can be overridden for individual playlist items with [advanced attributes](https://github.com/Cigaras/IPTV.bundle/wiki/Playlist#advanced-attributes).
