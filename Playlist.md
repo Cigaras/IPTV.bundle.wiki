@@ -31,7 +31,7 @@ See included [sample playlist](https://github.com/Cigaras/IPTV.bundle/blob/maste
 
 ### Advanced attributes ###
 
-It is possible to define a specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values can be found in file [_\Plex\Plex Media Server\Resources\Plug-ins-...\Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420).
+It is possible to define a specific [protocol](https://en.wikipedia.org/wiki/Streaming_media#Protocols), [audio codec](https://en.wikipedia.org/wiki/Audio_codec), [video codec](https://en.wikipedia.org/wiki/Video_codec) and [container](https://en.wikipedia.org/wiki/Digital_container_format#Multimedia_container_formats) using respective M3U attributes `protocol`, `audio_codec`, `video_codec` and `container`. Possible values could be found in file [_\Plex\Plex Media Server\Resources\Plug-ins-...\Framework.bundle\Contents\Resources\Versions\2\Python\Framework\api\constkit.py_](https://forums.plex.tv/discussion/comment/1379420/#Comment_1379420), however some users report other values that are very useful for iOS devices (#81).
 
 It is also possible to define a specific [user agent](https://en.wikipedia.org/wiki/User_agent) string for a stream using attribute `user_agent` that would be used instead of the default one or the one defined in [preferences](Preferences).
 
