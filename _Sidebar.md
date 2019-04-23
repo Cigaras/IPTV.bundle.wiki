@@ -6,3 +6,4 @@
 6. [Compatibility and limitations](Compatibility-and-limitations)
 7. [Troubleshooting](Troubleshooting)
 8. [How to install IPTV.bundle multiple times](How-to-install-IPTV.bundle-multiple-times)
+9. [How to uninstall IPTV.bundle completely](How-to-uninstall-IPTV.bundle-completely)
