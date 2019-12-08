@@ -1,0 +1,1 @@
+https://github.com/Cigaras/IPTV.bundle.wiki.git
